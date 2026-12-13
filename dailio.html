@@ -4,45 +4,45 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Privacy Policy for Dailio, a local-first habit tracker for Android.">
+    <meta name="description" content="Privacy Policy for Dailio, a local-first habit tracker for Android, including how Firebase analytics and crash reporting handle anonymous technical data.">
     <meta name="color-scheme" content="light dark">
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="icons/dailio.svg">
     <title>Privacy Policy — Dailio</title>
     <!--
     Before publishing:
     1. Replace every support.bitmavrick@gmail.com with your public support address.
     2. Update the effective and last-updated dates if needed.
-    3. Host this file together with terms-of-use.html.
+    3. Host this file together with dailio.terms.html and the icons directory.
   -->
     <style>
         :root {
             color-scheme: light dark;
-            --bg: #f6f9f3;
+            --bg: #f1f7ff;
             --surface: #ffffff;
-            --surface-soft: #edf4e8;
-            --text: #172015;
-            --muted: #5c6955;
-            --border: #dce6d5;
-            --accent: #2b6c17;
-            --accent-strong: #1f5110;
-            --accent-soft: #e4f1dd;
-            --shadow: 0 18px 45px rgba(31, 61, 21, 0.08);
+            --surface-soft: #e6f1fd;
+            --text: #13283d;
+            --muted: #55708a;
+            --border: #d2e5f6;
+            --accent: #1565c0;
+            --accent-strong: #0d47a1;
+            --accent-soft: #dfeeff;
+            --shadow: 0 18px 45px rgba(21, 101, 192, 0.10);
             --radius: 20px;
             --measure: 72ch;
         }
 
         @media (prefers-color-scheme: dark) {
             :root {
-                --bg: #10150e;
-                --surface: #181e15;
-                --surface-soft: #1e271a;
-                --text: #e8eee4;
-                --muted: #a5b29d;
-                --border: #2b3625;
-                --accent: #8fd07a;
-                --accent-strong: #b4e6a4;
-                --accent-soft: #24321e;
-                --shadow: 0 18px 45px rgba(0, 0, 0, 0.28);
+                --bg: #0a1624;
+                --surface: #101f30;
+                --surface-soft: #16293d;
+                --text: #e7f0f9;
+                --muted: #9fb3c8;
+                --border: #223a52;
+                --accent: #8cc6ff;
+                --accent-strong: #b8dcff;
+                --accent-soft: #152d44;
+                --shadow: 0 18px 45px rgba(0, 0, 0, 0.32);
             }
         }
 
@@ -134,19 +134,10 @@
         }
 
         .brand-mark {
-            display: grid;
-            place-items: center;
-            width: 38px;
+            display: block;
+            width: auto;
             height: 38px;
-            border-radius: 12px;
-            background: var(--accent);
-            color: #ffffff;
-            box-shadow: 0 8px 18px rgba(43, 108, 23, 0.24);
-        }
-
-        .brand-mark svg {
-            width: 22px;
-            height: 22px;
+            object-fit: contain;
         }
 
         .header-nav {
@@ -581,12 +572,7 @@
     <header class="site-header">
         <div class="wrap header-inner">
             <a class="brand" href="./dailio.html" aria-label="Dailio legal home">
-                <span class="brand-mark" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path
-                            d="M4,21q-0.82,0 -1.41,-0.59T2,19L2,5Q2,4.17 2.59,3.59T4,3L20,3q0.83,0 1.41,0.59T22,5L22,19q0,0.82 -0.59,1.41T20,21L4,21ZM4,19L20,19L20,5L4,5L4,19ZM5,17h5L10,15L5,15v2ZM14.55,15l4.95,-4.95L18.08,8.63l-3.52,3.55l-1.43,-1.42l-1.4,1.42L14.55,15ZM5,13h5L10,11L5,11v2ZM5,9h5L10,7L5,7L5,9ZM4,19L4,5L4,19Z" />
-                    </svg>
-                </span>
+                <img class="brand-mark" src="icons/dailio.svg" alt="" width="38" height="38" decoding="async">
                 <span>Dailio</span>
             </a>
 
@@ -602,21 +588,23 @@
             <p class="eyebrow">Legal</p>
             <h1>Privacy Policy</h1>
             <p class="meta">
-                Effective date: <time datetime="2026-11-20">November 20, 2026</time>
-                &middot; Last updated: <time datetime="2026-11-20">November 20, 2026</time>
+                Effective date: <time datetime="2026-12-13">December 13, 2026</time>
+                &middot; Last updated: <time datetime="2026-12-13">December 13, 2026</time>
             </p>
             <p class="lede">
-                Dailio is designed to work entirely on your device. This policy explains what
-                information the app handles, where it is stored, and the choices you have.
+                Dailio is designed to keep your data on your device. This policy explains what
+                information the app handles, how Firebase analytics and crash reporting work,
+                and the choices you have.
             </p>
 
             <div class="summary">
                 <strong>The short version</strong>
                 <p>
-                    We do not collect, transmit, sell, or share your personal information.
-                    Your habits, notes, and history stay on your device. Dailio has no accounts,
-                    ads, analytics, or third-party trackers, and the app does not request the
-                    Android Internet permission.
+                    We do not collect, sell, or share your personal information. Your habits,
+                    notes, and history stay on your device. Dailio has no accounts or ads. The
+                    app uses Firebase Analytics and Firebase Crashlytics for anonymous usage
+                    statistics and crash diagnostics; this data contains no personal information
+                    and is never shared for advertising.
                 </p>
             </div>
         </div>
@@ -632,6 +620,7 @@
                     <li><a href="#reminders">Reminders and notifications</a></li>
                     <li><a href="#backups">Backups, exports, and sharing</a></li>
                     <li><a href="#system-backup">Android system backup</a></li>
+                    <li><a href="#analytics">Analytics and crash reports</a></li>
                     <li><a href="#third-parties">Third-party services</a></li>
                     <li><a href="#retention">Retention and deletion</a></li>
                     <li><a href="#security">Security</a></li>
@@ -719,10 +708,16 @@
                     <h2>3. Information we collect</h2>
                     <p>
                         <strong>We do not collect personal information.</strong> Dailio does not
-                        require an account or sign-in. The app does not include advertising,
-                        analytics, crash-reporting, or tracking SDKs, and it does not request the
-                        Android Internet permission. We cannot see your habits, notes, moods, or
-                        usage history.
+                        require an account or sign-in. The app does not include advertising or
+                        cross-app tracking, and we cannot see your habits, notes, moods, or usage
+                        history.
+                    </p>
+                    <p>
+                        Dailio uses Firebase Analytics and Firebase Crashlytics, provided by Google,
+                        to collect anonymous usage statistics and crash diagnostics. This data is
+                        technical only, is not linked to your identity, and is never sold or used
+                        for advertising. See <a href="#analytics">Analytics and crash reports</a>
+                        for details.
                     </p>
                     <p>
                         Dailio does not use cookies or similar tracking technologies. These legal
@@ -733,8 +728,8 @@
                 <section id="permissions">
                     <h2>4. Device permissions</h2>
                     <p>
-                        Dailio asks only for permissions needed to support features you choose to
-                        use. Each permission is optional, and you can change it in Android Settings.
+                        Dailio uses only the permissions needed to support its features. Runtime
+                        permissions are optional, and you can change them in Android Settings.
                     </p>
                     <ul>
                         <li>
@@ -749,6 +744,11 @@
                         <li>
                             <strong>Run after restart:</strong> used to reschedule reminders after your
                             device restarts, updates, or changes time zone.
+                        </li>
+                        <li>
+                            <strong>Internet access:</strong> used only to send anonymous analytics
+                            and crash reports to Firebase. Your habits, notes, and completions are
+                            never uploaded.
                         </li>
                     </ul>
                     <p>
@@ -816,13 +816,51 @@
                     </p>
                 </section>
 
+                <section id="analytics">
+                    <h2>8. Analytics and crash reports</h2>
+                    <p>
+                        Dailio uses Firebase Analytics and Firebase Crashlytics, services provided
+                        by Google, to understand how the app is used and to diagnose crashes and
+                        other technical problems. These reports help us improve reliability and
+                        decide what to fix next.
+                    </p>
+                    <p>
+                        Firebase may process app usage events, crash logs, and technical diagnostics
+                        such as device model, operating system version, app version, and language,
+                        along with a randomly generated app-instance identifier. This information
+                        is used only for analytics and crash reporting. It is not linked to your
+                        identity, and we do not use it to track you across other apps or websites.
+                    </p>
+                    <p>
+                        <strong>No personal data is collected or shared.</strong> Firebase does not
+                        receive your habits, notes, moods, completions, focus-session history,
+                        display name, or preferences. We do not sell analytics or crash data, and we
+                        do not use it for advertising.
+                    </p>
+                    <div class="callout">
+                        <p>
+                            Firebase is provided by Google and processes this data under its own
+                            privacy policy. See
+                            <a href="https://policies.google.com/privacy" rel="noopener">Google&rsquo;s Privacy Policy</a>
+                            and
+                            <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase&rsquo;s Privacy and Security page</a>
+                            for details.
+                        </p>
+                    </div>
+                </section>
+
                 <section id="third-parties">
-                    <h2>8. Third-party services</h2>
+                    <h2>9. Third-party services</h2>
                     <p>
                         Dailio is distributed through Google Play. Google may collect information
                         about your download and use of the store under
                         <a href="https://policies.google.com/privacy" rel="noopener">Google&rsquo;s Privacy Policy</a>.
                         We do not receive your personal data from Google Play.
+                    </p>
+                    <p>
+                        Dailio also uses Firebase Analytics and Firebase Crashlytics, described in
+                        <a href="#analytics">Section 8</a>. Google processes that technical data
+                        under its own privacy policy.
                     </p>
                     <p>
                         The app uses open-source Android and Kotlin libraries, including AndroidX,
@@ -838,7 +876,7 @@
                 </section>
 
                 <section id="retention">
-                    <h2>9. Retention and deletion</h2>
+                    <h2>10. Retention and deletion</h2>
                     <p>
                         Your data remains on your device until you delete it. You can delete
                         individual habits, use <strong>Settings &rarr; Reset app</strong> to erase
@@ -851,13 +889,19 @@
                         practices and your device backup settings.
                     </p>
                     <p>
-                        Because we do not receive your data, we cannot access, export, or delete it
-                        on your behalf. You can export a copy or delete it directly in the app.
+                        Firebase analytics and crash diagnostics are retained by Google according
+                        to its own policies. Because this data contains no personal information
+                        about you, it cannot be used to identify you.
+                    </p>
+                    <p>
+                        Because we do not receive your personal data, we cannot access, export, or
+                        delete it on your behalf. You can export a copy or delete it directly in the
+                        app.
                     </p>
                 </section>
 
                 <section id="security">
-                    <h2>10. Security</h2>
+                    <h2>11. Security</h2>
                     <p>
                         Dailio stores your data in the app&rsquo;s private storage, which Android
                         protects from other apps. Dailio does not add its own encryption to the
@@ -871,7 +915,7 @@
                 </section>
 
                 <section id="rights">
-                    <h2>11. Your privacy rights</h2>
+                    <h2>12. Your privacy rights</h2>
                     <p>
                         Depending on where you live, you may have rights under privacy laws such as
                         the GDPR, UK GDPR, or the CCPA/CPRA, including rights to access, correct,
@@ -879,10 +923,10 @@
                         and non-discrimination.
                     </p>
                     <p>
-                        Because we do not receive your data, you can exercise these rights directly
-                        in Dailio: view and edit your data, export a backup or CSV file, delete
-                        individual habits, or use <strong>Reset app</strong> to erase everything.
-                        If you have questions, contact us at
+                        Because we do not receive your personal data, you can exercise these rights
+                        directly in Dailio: view and edit your data, export a backup or CSV file,
+                        delete individual habits, or use <strong>Reset app</strong> to erase
+                        everything. If you have questions, contact us at
                         <a href="mailto:support.bitmavrick@gmail.com">support.bitmavrick@gmail.com</a>.
                     </p>
                     <p>
@@ -893,7 +937,7 @@
                 </section>
 
                 <section id="children">
-                    <h2>12. Children&rsquo;s privacy</h2>
+                    <h2>13. Children&rsquo;s privacy</h2>
                     <p>
                         Dailio is not directed to children under 13 (or the minimum age required in
                         your country). We do not knowingly collect personal information from
@@ -904,16 +948,18 @@
                 </section>
 
                 <section id="international">
-                    <h2>13. International users</h2>
+                    <h2>14. International users</h2>
                     <p>
                         Dailio stores your data on your device, so we do not transfer your app data
                         internationally. If your device uses Android system backup, Google may
                         process that backup in other countries under its own privacy policy.
+                        Anonymous analytics and crash diagnostics sent through Firebase may also be
+                        processed by Google in other countries under Google&rsquo;s privacy policy.
                     </p>
                 </section>
 
                 <section id="changes">
-                    <h2>14. Changes to this policy</h2>
+                    <h2>15. Changes to this policy</h2>
                     <p>
                         We may update this Privacy Policy from time to time. When we do, we will
                         post the updated version at this location and change the effective date
@@ -927,7 +973,7 @@
                 </section>
 
                 <section id="contact">
-                    <h2>15. Contact</h2>
+                    <h2>16. Contact</h2>
                     <p>
                         If you have questions, concerns, or requests about this Privacy Policy or
                         Dailio&rsquo;s privacy practices, contact us:
@@ -948,8 +994,8 @@
         <div class="wrap footer-inner">
             <p>&copy; 2026 Dailio. All rights reserved.</p>
             <nav class="footer-nav" aria-label="Footer">
-                <a href="./privacy-policy.html">Privacy Policy</a>
-                <a href="./terms-of-use.html">Terms of Use</a>
+                <a href="./dailio.html">Privacy Policy</a>
+                <a href="./dailio.terms.html">Terms of Use</a>
                 <a href="mailto:support.bitmavrick@gmail.com">Support</a>
             </nav>
         </div>

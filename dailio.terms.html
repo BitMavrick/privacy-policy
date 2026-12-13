@@ -6,43 +6,43 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Terms of Use for Dailio, a local-first habit tracker for Android.">
     <meta name="color-scheme" content="light dark">
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="icons/dailio.svg">
     <title>Terms of Use — Dailio</title>
     <!--
     Before publishing:
     1. Replace every support.bitmavrick@gmail.com with your public support address.
     2. Update the effective and last-updated dates if needed.
-    3. Host this file together with privacy-policy.html.
+    3. Host this file together with dailio.html and the icons directory.
   -->
     <style>
         :root {
             color-scheme: light dark;
-            --bg: #f6f9f3;
+            --bg: #f1f7ff;
             --surface: #ffffff;
-            --surface-soft: #edf4e8;
-            --text: #172015;
-            --muted: #5c6955;
-            --border: #dce6d5;
-            --accent: #2b6c17;
-            --accent-strong: #1f5110;
-            --accent-soft: #e4f1dd;
-            --shadow: 0 18px 45px rgba(31, 61, 21, 0.08);
+            --surface-soft: #e6f1fd;
+            --text: #13283d;
+            --muted: #55708a;
+            --border: #d2e5f6;
+            --accent: #1565c0;
+            --accent-strong: #0d47a1;
+            --accent-soft: #dfeeff;
+            --shadow: 0 18px 45px rgba(21, 101, 192, 0.10);
             --radius: 20px;
             --measure: 72ch;
         }
 
         @media (prefers-color-scheme: dark) {
             :root {
-                --bg: #10150e;
-                --surface: #181e15;
-                --surface-soft: #1e271a;
-                --text: #e8eee4;
-                --muted: #a5b29d;
-                --border: #2b3625;
-                --accent: #8fd07a;
-                --accent-strong: #b4e6a4;
-                --accent-soft: #24321e;
-                --shadow: 0 18px 45px rgba(0, 0, 0, 0.28);
+                --bg: #0a1624;
+                --surface: #101f30;
+                --surface-soft: #16293d;
+                --text: #e7f0f9;
+                --muted: #9fb3c8;
+                --border: #223a52;
+                --accent: #8cc6ff;
+                --accent-strong: #b8dcff;
+                --accent-soft: #152d44;
+                --shadow: 0 18px 45px rgba(0, 0, 0, 0.32);
             }
         }
 
@@ -134,19 +134,10 @@
         }
 
         .brand-mark {
-            display: grid;
-            place-items: center;
-            width: 38px;
+            display: block;
+            width: auto;
             height: 38px;
-            border-radius: 12px;
-            background: var(--accent);
-            color: #ffffff;
-            box-shadow: 0 8px 18px rgba(43, 108, 23, 0.24);
-        }
-
-        .brand-mark svg {
-            width: 22px;
-            height: 22px;
+            object-fit: contain;
         }
 
         .header-nav {
@@ -542,12 +533,7 @@
     <header class="site-header">
         <div class="wrap header-inner">
             <a class="brand" href="./dailio.html" aria-label="Dailio legal home">
-                <span class="brand-mark" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path
-                            d="M4,21q-0.82,0 -1.41,-0.59T2,19L2,5Q2,4.17 2.59,3.59T4,3L20,3q0.83,0 1.41,0.59T22,5L22,19q0,0.82 -0.59,1.41T20,21L4,21ZM4,19L20,19L20,5L4,5L4,19ZM5,17h5L10,15L5,15v2ZM14.55,15l4.95,-4.95L18.08,8.63l-3.52,3.55l-1.43,-1.42l-1.4,1.42L14.55,15ZM5,13h5L10,11L5,11v2ZM5,9h5L10,7L5,7L5,9ZM4,19L4,5L4,19Z" />
-                    </svg>
-                </span>
+                <img class="brand-mark" src="icons/dailio.svg" alt="" width="38" height="38" decoding="async">
                 <span>Dailio</span>
             </a>
 
@@ -563,8 +549,8 @@
             <p class="eyebrow">Legal</p>
             <h1>Terms of Use</h1>
             <p class="meta">
-                Effective date: <time datetime="2026-11-20">November 20, 2026</time>
-                &middot; Last updated: <time datetime="2026-11-20">November 20, 2026</time>
+                Effective date: <time datetime="2026-12-13">December 13, 2026</time>
+                &middot; Last updated: <time datetime="2026-12-13">December 13, 2026</time>
             </p>
             <p class="lede">
                 These Terms of Use explain the rules for using Dailio. By installing or using
@@ -631,6 +617,12 @@
                         reminders, record completions and notes, review your activity, and manage
                         your data locally on your device. Dailio does not require an account and is
                         designed to work without sending your personal data to us.
+                    </p>
+                    <p>
+                        Dailio uses Firebase Analytics and Firebase Crashlytics, services provided
+                        by Google, to understand app usage and diagnose crashes. These services
+                        process anonymous technical and usage data only. Our
+                        <a href="./dailio.html">Privacy Policy</a> explains what Firebase handles.
                     </p>
                 </section>
 
@@ -790,6 +782,13 @@
                         privacy practices of third-party services.
                     </p>
                     <p>
+                        Dailio uses Firebase Analytics and Firebase Crashlytics, services provided by
+                        Google, to collect anonymous usage statistics and crash diagnostics. No
+                        personal data is collected or shared. Firebase is subject to Google&rsquo;s
+                        privacy policy, which is described in our
+                        <a href="./dailio.html">Privacy Policy</a>.
+                    </p>
+                    <p>
                         Dailio is not affiliated with, endorsed by, or sponsored by Google or any
                         other third-party service unless we expressly state otherwise.
                     </p>
@@ -944,7 +943,7 @@
         <div class="wrap footer-inner">
             <p>&copy; 2026 Dailio. All rights reserved.</p>
             <nav class="footer-nav" aria-label="Footer">
-                <a href="./privacy-policy.html">Privacy Policy</a>
+                <a href="./dailio.html">Privacy Policy</a>
                 <a href="./dailio.terms.html">Terms of Use</a>
                 <a href="mailto:support.bitmavrick@gmail.com">Support</a>
             </nav>
