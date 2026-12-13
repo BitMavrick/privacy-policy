@@ -9,8 +9,7 @@
         content="The terms for using Journey, a local-first journal. Your journal is yours, it lives on your device, and you are responsible for backups.">
     <meta name="robots" content="index,follow">
     <link rel="canonical" href="https://bitmavrick.github.io/privacy-policy/journy.terms.html">
-    <link rel="icon"
-        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='5' y='7' width='20' height='34' rx='7' fill='%23F2A93B'/%3E%3Crect x='23' y='7' width='20' height='34' rx='7' fill='%23E4572E'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="icons/journey.svg">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Journey">
     <meta property="og:title" content="Terms of Use — Journey">
@@ -158,9 +157,9 @@
 
         .brand-mark {
             display: block;
-            width: 36px;
+            width: auto;
             height: 36px;
-            border-radius: 11px;
+            object-fit: contain;
         }
 
         .site-nav {
@@ -507,7 +506,6 @@
             }
 
             .brand-mark {
-                width: 32px;
                 height: 32px;
             }
 
@@ -581,14 +579,7 @@
     <header class="site-header">
         <div class="wrap header-inner">
             <a class="brand" href="journey.html" aria-label="Journey legal home">
-                <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-                    <rect x="5" y="7" width="20" height="34" rx="7" fill="#F2A93B" />
-                    <rect x="23" y="7" width="20" height="34" rx="7" fill="#E4572E" />
-                    <rect x="10" y="16" width="10" height="3" rx="1.5" fill="#FFF7EC" opacity=".9" />
-                    <rect x="10" y="22" width="7" height="3" rx="1.5" fill="#FFF7EC" opacity=".9" />
-                    <rect x="28" y="16" width="10" height="3" rx="1.5" fill="#FFF7EC" opacity=".9" />
-                    <rect x="28" y="22" width="7" height="3" rx="1.5" fill="#FFF7EC" opacity=".9" />
-                </svg>
+                <img class="brand-mark" src="icons/journey.svg" alt="" width="43" height="36" decoding="async">
                 <span>Journey</span>
             </a>
             <nav class="site-nav" aria-label="Legal documents">
@@ -605,7 +596,7 @@
             <p class="lede">These are the terms for using Journey. They are written to be readable, not to hide
                 anything. By using the app, you agree to them.</p>
             <div class="meta">
-                <span class="pill">Effective <time datetime="2026-11-18">18 November 2026</time></span>
+                <span class="pill">Effective <time datetime="2026-12-13">13 December 2026</time></span>
                 <span class="pill warm">Your journal is yours</span>
             </div>
         </div>
@@ -617,6 +608,7 @@
                     <ol>
                         <li><a href="#journal">Your journal</a></li>
                         <li><a href="#storage">Private, local storage</a></li>
+                        <li><a href="#analytics">Analytics &amp; crash reports</a></li>
                         <li><a href="#use">Acceptable use</a></li>
                         <li><a href="#suggestions">On-device suggestions</a></li>
                         <li><a href="#location">Location &amp; maps</a></li>
@@ -634,8 +626,8 @@
                 <div class="callout">
                     <span class="label">The short version</span>
                     <p><strong>You own your journal. It lives on your device. You are responsible for your backups and
-                            for keeping your device secure.</strong> Journey has no account, no server, and no way for
-                        us to recover a journal you did not back up.</p>
+                            for keeping your device secure.</strong> Journey has no account, no Journey server, and no
+                        way for us to recover a journal you did not back up.</p>
                 </div>
 
                 <section id="journal">
@@ -655,6 +647,17 @@
                         readable exports you saved outside the app are your responsibility and must be deleted
                         separately.
                     </div>
+                </section>
+
+                <section id="analytics">
+                    <h2>Analytics &amp; crash reports</h2>
+                    <p>Journey uses Firebase Analytics and Firebase Crashlytics, services provided by Google, to
+                        understand how the app is used and to diagnose crashes and other technical problems. These
+                        reports contain technical and usage information only. No personal data is collected, and your
+                        journal entries and media are never included.</p>
+                    <p>Firebase is provided by Google and is subject to Google&rsquo;s privacy policy. The
+                        <a href="journey.html">Privacy Policy</a> explains what Firebase processes and links to
+                        Google&rsquo;s policy for more detail.</p>
                 </section>
 
                 <section id="use">
@@ -726,7 +729,7 @@
         <div class="wrap footer-inner">
             <div>
                 <p><strong>Journey</strong> &middot; A local-first journal.</p>
-                <p class="fine">No account, no ads, and no tracking.</p>
+                <p class="fine">No account, no ads, and no personal data collected.</p>
             </div>
             <nav class="footer-links" aria-label="Footer">
                 <a href="journey.html">Privacy policy</a>

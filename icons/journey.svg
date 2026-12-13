@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384" height="318.735" viewBox="0 0 384 318.735">
+  <defs>
+    <linearGradient id="linear-gradient" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffca99"/>
+      <stop offset="0.3" stop-color="#ffa959"/>
+      <stop offset="1" stop-color="#ff6d00"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ff6d00"/>
+      <stop offset="0.35" stop-color="#ff8c33"/>
+      <stop offset="1" stop-color="#ffc299"/>
+    </linearGradient>
+  </defs>
+  <g id="gemini-svg" transform="translate(-64 -97.265)">
+    <path id="Path_1" data-name="Path 1" d="M80,176H256V416H132a68,68,0,0,1-68-68V192A16,16,0,0,1,80,176Z" fill="#ffe3cc"/>
+    <path id="Path_2" data-name="Path 2" d="M256,176H432a16,16,0,0,1,16,16V348a68,68,0,0,1-68,68H256Z" fill="#e65100"/>
+    <path id="Path_3" data-name="Path 3" d="M117,112a15,15,0,0,1,22-13l117,65V416L155,360a72,72,0,0,1-38-64Z" fill="url(#linear-gradient)"/>
+    <path id="Path_4" data-name="Path 4" d="M256,164,373,99a15,15,0,0,1,22,13V296a72,72,0,0,1-38,64L256,416Z" fill="url(#linear-gradient-2)"/>
+  </g>
+</svg>

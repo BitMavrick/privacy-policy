@@ -6,16 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Privacy Policy — Journey</title>
     <meta name="description"
-        content="How Journey stores your journal on your device, which permissions it uses, and why there is no account, server, analytics, or tracking.">
+        content="How Journey stores your journal on your device, which permissions it uses, and how Firebase analytics and crash reporting work without collecting personal data.">
     <meta name="robots" content="index,follow">
     <link rel="canonical" href="https://bitmavrick.github.io/privacy-policy/journey.html">
-    <link rel="icon"
-        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='5' y='7' width='20' height='34' rx='7' fill='%23F2A93B'/%3E%3Crect x='23' y='7' width='20' height='34' rx='7' fill='%23E4572E'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="icons/journey.svg">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Journey">
     <meta property="og:title" content="Privacy Policy — Journey">
     <meta property="og:description"
-        content="How Journey stores your journal on your device, which permissions it uses, and why there is no account, server, analytics, or tracking.">
+        content="How Journey stores your journal on your device, which permissions it uses, and how Firebase analytics and crash reporting work without collecting personal data.">
     <meta property="og:url" content="https://bitmavrick.github.io/privacy-policy/journey.html">
     <meta name="theme-color" content="#F7F3EA" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#101613" media="(prefers-color-scheme: dark)">
@@ -158,9 +157,9 @@
 
         .brand-mark {
             display: block;
-            width: 36px;
+            width: auto;
             height: 36px;
-            border-radius: 11px;
+            object-fit: contain;
         }
 
         .site-nav {
@@ -542,7 +541,6 @@
             }
 
             .brand-mark {
-                width: 32px;
                 height: 32px;
             }
 
@@ -620,14 +618,7 @@
     <header class="site-header">
         <div class="wrap header-inner">
             <a class="brand" href="journey.html" aria-label="Journey legal home">
-                <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-                    <rect x="5" y="7" width="20" height="34" rx="7" fill="#F2A93B" />
-                    <rect x="23" y="7" width="20" height="34" rx="7" fill="#E4572E" />
-                    <rect x="10" y="16" width="10" height="3" rx="1.5" fill="#FFF7EC" opacity=".9" />
-                    <rect x="10" y="22" width="7" height="3" rx="1.5" fill="#FFF7EC" opacity=".9" />
-                    <rect x="28" y="16" width="10" height="3" rx="1.5" fill="#FFF7EC" opacity=".9" />
-                    <rect x="28" y="22" width="7" height="3" rx="1.5" fill="#FFF7EC" opacity=".9" />
-                </svg>
+                <img class="brand-mark" src="icons/journey.svg" alt="" width="43" height="36" decoding="async">
                 <span>Journey</span>
             </a>
             <nav class="site-nav" aria-label="Legal documents">
@@ -642,11 +633,11 @@
             <p class="eyebrow">Legal</p>
             <h1>Privacy Policy</h1>
             <p class="lede">Journey is a local-first journal. Your words belong on your device, not on a server. This
-                page explains what the app stores, which permissions it asks for, and when Android system services are
-                involved.</p>
+                page explains what the app stores, which permissions it asks for, how Firebase helps us understand
+                crashes and app usage, and when Android system services are involved.</p>
             <div class="meta">
-                <span class="pill">Effective <time datetime="2026-11-18">18 November 2026</time></span>
-                <span class="pill warm">No account &middot; no tracking</span>
+                <span class="pill">Effective <time datetime="2026-12-13">13 December 2026</time></span>
+                <span class="pill warm">No account &middot; no personal data</span>
             </div>
         </div>
 
@@ -659,7 +650,7 @@
                         <li><a href="#permissions">Permissions</a></li>
                         <li><a href="#location">Location, maps &amp; geocoding</a></li>
                         <li><a href="#backups">Backups &amp; exports</a></li>
-                        <li><a href="#tracking">No analytics, ads or tracking</a></li>
+                        <li><a href="#analytics">Analytics &amp; crash reports</a></li>
                         <li><a href="#health">Health Connect</a></li>
                         <li><a href="#children">Children</a></li>
                         <li><a href="#choices">Your choices</a></li>
@@ -686,7 +677,7 @@
                         <li>No account</li>
                         <li>No Journey server</li>
                         <li>No cloud sync</li>
-                        <li>No tracking</li>
+                        <li>No personal data</li>
                     </ul>
                     <div class="callout">
                         <span class="label">Privacy by default</span>
@@ -767,13 +758,24 @@
                     </div>
                 </section>
 
-                <section id="tracking">
-                    <h2>No analytics, ads or tracking</h2>
-                    <p>Journey contains no advertising SDK, no analytics SDK, no Firebase, and no third-party tracking.
-                        The app does not request the Android <code>INTERNET</code> permission.</p>
+                <section id="analytics">
+                    <h2>Analytics &amp; crash reports</h2>
+                    <p>Journey uses Firebase Analytics and Firebase Crashlytics, services provided by Google, to
+                        understand how the app is used and to diagnose crashes and other technical problems. These
+                        reports help us improve reliability and decide what to fix next.</p>
+                    <p>Firebase may process app usage events, crash logs, and technical diagnostics such as device
+                        model, operating system version, app version, and language, along with a randomly generated
+                        app-instance identifier. This information is used only for analytics and crash reporting. It is
+                        not linked to your identity, and we do not use it to track you across other apps or websites.</p>
+                    <p><strong>No personal data is collected.</strong> Firebase does not receive your journal entries,
+                        titles, moods, places, photos, videos, audio, profile name or photo, location history, contacts,
+                        or Health Connect data. We do not sell this data or use it for advertising.</p>
                     <div class="note">
-                        Android&rsquo;s system geocoder may use a network service to suggest a place name, as described
-                        above. Journey itself does not make direct network requests.
+                        <strong>Firebase is provided by Google.</strong> Google processes this data under its own
+                        privacy policy. See <a href="https://policies.google.com/privacy" target="_blank"
+                            rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a> and <a
+                            href="https://firebase.google.com/support/privacy" target="_blank"
+                            rel="noopener noreferrer">Firebase&rsquo;s Privacy and Security page</a> for details.
                     </div>
                 </section>
 
@@ -827,7 +829,7 @@
         <div class="wrap footer-inner">
             <div>
                 <p><strong>Journey</strong> &middot; A local-first journal.</p>
-                <p class="fine">No account, no ads, and no tracking.</p>
+                <p class="fine">No account, no ads, and no personal data collected.</p>
             </div>
             <nav class="footer-links" aria-label="Footer">
                 <a href="journey.html">Privacy policy</a>
